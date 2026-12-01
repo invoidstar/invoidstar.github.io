@@ -39,7 +39,7 @@ export const publications: Publication[] = [
   {
     year: 2027,
     title: 'SMART: Structured Motion Tokens Meet Retrieval-Augmented Masked Generation for Sign Language Production',
-    authors: 'Qianren Guo, Qi Chu, Shengqin Wang, Yuehang Wang, Shuang Xu, Yu Jiang',
+    authors: 'Qianren Guo, Qi Chu, Shengqin Wang, Yuehang Wang, Shuang Xu, Yu Jiang*',
     venue: 'AAAI Conference on Artificial Intelligence',
     venueShort: 'AAAI',
     area: 'Multimodal',
