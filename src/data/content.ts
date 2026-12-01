@@ -37,6 +37,16 @@ export interface Dataset {
 
 export const publications: Publication[] = [
   {
+    year: 2027,
+    title: 'SMART: Structured Motion Tokens Meet Retrieval-Augmented Masked Generation for Sign Language Production',
+    authors: 'Qianren Guo, Qi Chu, Shengqin Wang, Yuehang Wang, Shuang Xu, Yu Jiang',
+    venue: 'AAAI Conference on Artificial Intelligence',
+    venueShort: 'AAAI',
+    area: 'Multimodal',
+    featured: true,
+    links: [],
+  },
+  {
     year: 2026,
     title: 'HyperSign+: Multi-Scale Co-occurrence Perception for Hierarchical Sign Language Recognition and Translation',
     authors: 'Qianren Guo, Qi Chu, Sen Liu, Yuehang Wang, Zhongzheng An, Shuang Xu, Yu Jiang*',
@@ -257,6 +267,7 @@ export const researchAreas = [
 ];
 
 export const news = [
+  {date: '2026.11', en: 'SMART was accepted by AAAI 2027.', zh: 'SMART 论文被 AAAI 2027 录用。'},
   {date: '2026.11', en: 'HyperSign+ was accepted by PR.', zh: 'HyperSign+ 论文被 PR 录用。'},
   {date: '2026.09', en: 'Started Ph.D. studies at UESTC.', zh: '于电子科技大学开始博士阶段的研究。'},
   {date: '2026.03', en: 'GANet was published in Complex Engineering Systems.', zh: 'GANet 论文发表于 Complex Engineering Systems。'},
