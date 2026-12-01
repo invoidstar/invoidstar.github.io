@@ -113,7 +113,8 @@ button,a,summary{outline-offset:4px}
 .publications-section{padding-top:84px;background:#fff;border-block:1px solid #f1eef4}
 .publication-list{border-top:1px solid var(--line)}
 .pub-row{display:grid;grid-template-columns:75px minmax(0,1fr);gap:12px;border-bottom:1px solid #efecf2;padding:27px 9px 28px 0}
-.pub-index{font:italic 21px var(--serif);color:#b2a5c7;padding-top:12px}
+.pub-content{grid-column:2;grid-row:1;min-width:0}
+.pub-index{grid-column:1;grid-row:1;font:italic 21px var(--serif);color:#b2a5c7;padding-top:12px}
 .pub-topline{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .pub-year,.pub-category{font-size:11px;font-weight:800;letter-spacing:1.35px;color:#8a77ad}
 .pub-category{color:#817e92}

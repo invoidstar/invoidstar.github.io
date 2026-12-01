@@ -14,7 +14,7 @@ const initialVisible = Math.min(PAGE_SIZE, publications.length);
     <p class="section-eyebrow">{t.pagePubEyebrow} / 01</p>
     <h1>{t.pagePubTitle}<span class="page-title-dot">.</span></h1>
     <p class="subpage-description">{t.pagePubIntro}</p>
-    <div class="page-divider"><span>RESEARCH ARCHIVE</span><span>2024 — {new Date().getFullYear()}</span></div>
+    <div class="page-divider"><span>RESEARCH ARCHIVE</span><span>{Math.min(...publications.map(item => item.year))} — {Math.max(...publications.map(item => item.year))}</span></div>
   </div>
 </section>
 <section class="section subpage-content">

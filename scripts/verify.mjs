@@ -24,7 +24,7 @@ for (const locale of ['', 'zh/']) {
   const projects = read(join(locale, 'projects/index.html'));
   const datasets = read(join(locale, 'datasets/index.html'));
   const about = read(join(locale, 'about/index.html'));
-  for (const name of ['TextSLR', 'GANet', 'HyperSign', 'DGRFormer', 'EvCSLR', 'Event-based Image Deblurring']) {
+  for (const name of ['SMART: Structured Motion Tokens Meet Retrieval-Augmented Masked Generation for Sign Language Production', 'TextSLR', 'GANet', 'HyperSign', 'DGRFormer', 'EvCSLR', 'Event-based Image Deblurring']) {
     assert.ok(home.includes(name) && pubs.includes(name), 'Missing publication: ' + name);
   }
   for (const name of ['EVDB', 'EvCSLR', 'IllumSLR', 'EvSL']) {
@@ -57,8 +57,11 @@ for (const locale of ['', 'zh/']) {
     : 'HyperSign+ was accepted by PR.';
   assert.ok(home.includes(expectedNews), 'Localized HyperSign+ news missing');
   assert.ok(!home.includes('HyperSign+ was accepted by Pattern Recognition.') && !home.includes('2026.11.08'), 'Old news phrasing must be removed');
-  assert.equal((home.match(/class="pub-row/g) || []).length, 7, 'Expected seven home publication rows');
-  assert.equal((pubs.match(/class="pub-row/g) || []).length, 7, 'Expected seven archive publication rows');
+  const totalPublications = Number(pubs.match(/data-publication-filter="all"[^>]*>[^<]*<span>(\d+)<\/span>/)?.[1]);
+  assert.ok(totalPublications > 0, 'Missing publication total');
+  for (const html of [home, pubs]) {
+    assert.equal((html.match(/class="pub-row/g) || []).length, totalPublications, 'Publication list is incomplete');
+  }
 
   const sections = ['01 / RESEARCH','02 / UPDATES','03 / PUBLICATIONS','04 / PROJECTS','05 / DATASETS','06 / PROFILE'];
   let last = -1;
@@ -106,4 +109,4 @@ assert.ok(readme.includes('[https://invoidstar.github.io/](https://invoidstar.gi
 assert.ok(!readme.includes('/personal-page/'), 'Old preview URL remains in README');
 assert.ok(readme.includes('GitHub Pages only'), 'README does not specify GitHub Pages-only deployment');
 
-console.log('PASS: 10 localized pages; site title and root URLs; themes; 6 reordered sections; longer research summaries; About/ZIONEER bilingual dates; 10/page pagination; four research projects including ElysiaTools, 4 datasets and 7 publications including HyperSign+.');
+console.log('PASS: 10 localized pages; site title and root URLs; themes; 6 reordered sections; longer research summaries; About/ZIONEER bilingual dates; 10/page pagination; four research projects including ElysiaTools, 4 datasets and publication lists including SMART and HyperSign+.');
