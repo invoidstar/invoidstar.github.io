@@ -266,7 +266,7 @@ export const researchAreas = [
 ];
 
 export const news = [
-  {date: '2026.11', en: 'SMART was accepted by AAAI 2027.', zh: 'SMART 论文被 AAAI 2027 录用。'},
+  {date: '2026.12', en: 'SMART was accepted by AAAI 2027.', zh: 'SMART 论文被 AAAI 2027 录用。'},
   {date: '2026.11', en: 'HyperSign+ was accepted by PR.', zh: 'HyperSign+ 论文被 PR 录用。'},
   {date: '2026.09', en: 'Started Ph.D. studies at UESTC.', zh: '于电子科技大学开始博士阶段的研究。'},
   {date: '2026.03', en: 'GANet was published in Complex Engineering Systems.', zh: 'GANet 论文发表于 Complex Engineering Systems。'},
